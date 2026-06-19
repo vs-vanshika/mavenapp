@@ -23,6 +23,7 @@ steps {
 sh 'java -jar target/mavenapp-1.0-SNAPSHOT.jar'
 }
 }
+}
 post {
 success { 
 echo 'Build success'
